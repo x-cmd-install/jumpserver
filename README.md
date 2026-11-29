@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 32,060 · **Forks**: 5,832 · **Open issues**: 8,188 · **Contributors**: 132
+- **Stars**: 32,061 · **Forks**: 5,834 · **Open issues**: 8,187 · **Contributors**: 132
 
 ## Totals (cumulative)
 
-- **Releases**: 278 · **Merged PRs**: 8713 · **Open PRs**: 10 · **Closed issues**: 8139 · **Open issues**: 49 · **Commits**: 14209
+- **Releases**: 278 · **Merged PRs**: 8713 · **Open PRs**: 10 · **Closed issues**: 8138 · **Open issues**: 49 · **Commits**: 14209
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 4 | 175 | 8 | 75 | 40 | 271 |
-| last60d | 2026-09-29 | 8 | 339 | 10 | 153 | 41 | 490 |
-| 90d | 2026-08-30 | 9 | 501 | 10 | 245 | 43 | 738 |
-| last180d | 2026-06-01 | 14 | 780 | 10 | 398 | 47 | 1231 |
-| 360d | 2025-12-03 | 17 | 938 | 10 | 630 | 48 | 1676 |
-| last720d | 2024-12-08 | 43 | 1875 | 10 | 1325 | 49 | 2361 |
+| 30d | 2026-10-30 | 4 | 170 | 8 | 72 | 40 | 205 |
+| last60d | 2026-09-30 | 8 | 337 | 10 | 152 | 41 | 481 |
+| 90d | 2026-08-31 | 9 | 497 | 10 | 240 | 43 | 708 |
+| last180d | 2026-06-02 | 14 | 776 | 10 | 394 | 47 | 1195 |
+| 360d | 2025-12-04 | 17 | 934 | 10 | 624 | 48 | 1649 |
+| last720d | 2024-12-09 | 43 | 1866 | 10 | 1322 | 49 | 2361 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for jumpserver lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:05:11Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:38:37Z._
