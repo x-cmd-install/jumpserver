@@ -14,11 +14,11 @@ x install jumpserver
 
 ## Code insight
 
-Total: **227,541** lines of code across **2139** files in the top 5 languages.
+Total: **228,235** lines of code across **2149** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 176,711 | 3,913 | 27,815 | 1881 |
+| Python | 177,405 | 3,939 | 27,931 | 1891 |
 | JavaScript | 21,188 | 2,346 | 2,031 | 49 |
 | Css | 13,571 | 458 | 2,430 | 21 |
 | Yaml | 8,633 | 558 | 627 | 165 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 32,080 · **Forks**: 5,839 · **Open issues**: 8,211 · **Contributors**: 135
+- **Stars**: 32,086 · **Forks**: 5,840 · **Open issues**: 8,215 · **Contributors**: 135
 
 ## Totals (cumulative)
 
-- **Releases**: 278 · **Merged PRs**: 8772 · **Open PRs**: 3 · **Closed issues**: 8160 · **Open issues**: 51 · **Commits**: 14288
+- **Releases**: 278 · **Merged PRs**: 8785 · **Open PRs**: 6 · **Closed issues**: 8164 · **Open issues**: 51 · **Commits**: 14303
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 4 | 204 | 1 | 86 | 42 | 296 |
-| last60d | 2026-10-05 | 8 | 392 | 3 | 170 | 44 | 572 |
-| 90d | 2026-09-05 | 9 | 540 | 3 | 251 | 46 | 799 |
-| last180d | 2026-06-07 | 14 | 829 | 3 | 412 | 49 | 1286 |
-| 360d | 2025-12-09 | 17 | 982 | 3 | 636 | 50 | 1740 |
-| last720d | 2024-12-14 | 43 | 1905 | 3 | 1331 | 51 | 2414 |
+| 30d | 2026-11-05 | 4 | 205 | 4 | 84 | 41 | 316 |
+| last60d | 2026-10-06 | 8 | 405 | 6 | 173 | 44 | 592 |
+| 90d | 2026-09-06 | 9 | 553 | 6 | 254 | 46 | 819 |
+| last180d | 2026-06-08 | 14 | 840 | 6 | 414 | 49 | 1306 |
+| 360d | 2025-12-10 | 17 | 990 | 6 | 638 | 50 | 1760 |
+| last720d | 2024-12-15 | 43 | 1918 | 6 | 1335 | 51 | 2429 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for jumpserver lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T03:13:19Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T07:55:54Z._
