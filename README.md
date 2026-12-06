@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v4.10.22` (2026-11-26)
-- **Last commit**: 2026-12-04
+- **Last commit**: 2026-12-06
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 32,086 · **Forks**: 5,840 · **Open issues**: 8,215 · **Contributors**: 135
+- **Stars**: 32,091 · **Forks**: 5,842 · **Open issues**: 8,215 · **Contributors**: 136
 
 ## Totals (cumulative)
 
-- **Releases**: 278 · **Merged PRs**: 8785 · **Open PRs**: 6 · **Closed issues**: 8164 · **Open issues**: 51 · **Commits**: 14303
+- **Releases**: 278 · **Merged PRs**: 8786 · **Open PRs**: 6 · **Closed issues**: 8164 · **Open issues**: 51 · **Commits**: 14304
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 4 | 205 | 4 | 84 | 41 | 316 |
-| last60d | 2026-10-06 | 8 | 405 | 6 | 173 | 44 | 592 |
-| 90d | 2026-09-06 | 9 | 553 | 6 | 254 | 46 | 819 |
-| last180d | 2026-06-08 | 14 | 840 | 6 | 414 | 49 | 1306 |
-| 360d | 2025-12-10 | 17 | 990 | 6 | 638 | 50 | 1760 |
-| last720d | 2024-12-15 | 43 | 1918 | 6 | 1335 | 51 | 2429 |
+| 30d | 2026-11-06 | 4 | 196 | 4 | 79 | 41 | 215 |
+| last60d | 2026-10-07 | 8 | 406 | 6 | 173 | 44 | 499 |
+| 90d | 2026-09-07 | 9 | 550 | 6 | 249 | 46 | 770 |
+| last180d | 2026-06-09 | 14 | 840 | 6 | 413 | 49 | 1278 |
+| 360d | 2025-12-11 | 17 | 989 | 6 | 635 | 50 | 1744 |
+| last720d | 2024-12-16 | 43 | 1916 | 6 | 1329 | 51 | 2430 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for jumpserver lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:55:54Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:59:26Z._
