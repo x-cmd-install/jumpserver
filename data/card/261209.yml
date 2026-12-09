@@ -1,0 +1,187 @@
+about:
+  description: "JumpServer is an Open-source Privileged Access Management (PAM) platform with AI-powered capabilities, providing DevOps and IT teams a unified workspace to securely access SSH, RDP, Kubernetes, databases, websites, RemoteApp, VirtualApp, and more."
+  license: GPL-3.0
+  homepage: https://jumpserver.com
+  head: eda7ceb
+  archived: false
+  latestVersion: "v4.10.22"
+  latestRelease: "v4.10.22"
+  latestPrerelease: ""
+  collectedAt: 2026-12-09T11:42:22Z
+timeline:
+  created: 2014-07-04
+  lastCommit: 2026-12-09
+  lastVersion: 2026-11-26
+  lastRelease: 2026-11-26
+  lastPrerelease: 
+popularity:
+  star: 32109
+  watcher: 655
+  fork: 5842
+  release: 278
+  contributor: 138
+  pullRequest: 10025
+  issue: 8227
+language:
+  Python: 9879756
+  CSS: 258371
+  JavaScript: 15656
+  Shell: 12601
+  PowerShell: 5270
+  Dockerfile: 3234
+  Batchfile: 1827
+  Go Template: 378
+totalBytes: 10177093
+recent:
+  last30d:
+    since: 2026-11-09
+    release: 4
+    mergedPR: 221
+    openPR: 6
+    closedIssue: 109
+    openIssue: 21
+    commit: 271
+  last60d:
+    since: 2026-10-10
+    release: 8
+    mergedPR: 416
+    openPR: 8
+    closedIssue: 194
+    openIssue: 24
+    commit: 555
+  last90d:
+    since: 2026-09-10
+    release: 9
+    mergedPR: 556
+    openPR: 8
+    closedIssue: 271
+    openIssue: 25
+    commit: 826
+  last180d:
+    since: 2026-06-12
+    release: 14
+    mergedPR: 868
+    openPR: 8
+    closedIssue: 444
+    openIssue: 27
+    commit: 1334
+  last360d:
+    since: 2025-12-14
+    release: 17
+    mergedPR: 1021
+    openPR: 8
+    closedIssue: 667
+    openIssue: 28
+    commit: 1800
+  last720d:
+    since: 2024-12-19
+    release: 43
+    mergedPR: 1920
+    openPR: 8
+    closedIssue: 1359
+    openIssue: 29
+    commit: 2444
+total:
+  release: 278
+  mergedPR: 8822
+  openPR: 8
+  closedIssue: 8198
+  openIssue: 29
+  commit: 14344
+---
+path: /home/runner/.x-repo/github.com/jumpserver/jumpserver
+collectedAt: 2026-12-09T11:42:41Z
+loc:
+  Python:
+    code: 181522
+    comments: 4033
+    blanks: 28501
+    files: 1928
+  JavaScript:
+    code: 21631
+    comments: 2349
+    blanks: 2085
+    files: 51
+  Css:
+    code: 14314
+    comments: 473
+    blanks: 2588
+    files: 22
+  Yaml:
+    code: 8633
+    comments: 581
+    blanks: 628
+    files: 165
+  Svg:
+    code: 3489
+    comments: 17
+    blanks: 18
+    files: 23
+  Html:
+    code: 3295
+    comments: 5
+    blanks: 224
+    files: 98
+  Sh:
+    code: 364
+    comments: 51
+    blanks: 78
+    files: 25
+  Toml:
+    code: 213
+    comments: 0
+    blanks: 10
+    files: 1
+  PowerShell:
+    code: 103
+    comments: 0
+    blanks: 2
+    files: 1
+  Dockerfile:
+    code: 71
+    comments: 0
+    blanks: 20
+    files: 1
+  Sql:
+    code: 34
+    comments: 12
+    blanks: 7
+    files: 1
+  Batch:
+    code: 27
+    comments: 0
+    blanks: 4
+    files: 1
+  ForgeConfig:
+    code: 15
+    comments: 0
+    blanks: 1
+    files: 1
+  Pan:
+    code: 12
+    comments: 0
+    blanks: 1
+    files: 1
+  Bitbake:
+    code: 4
+    comments: 0
+    blanks: 1
+    files: 1
+  Markdown:
+    code: 0
+    comments: 3717
+    blanks: 916
+    files: 34
+  Text:
+    code: 0
+    comments: 60
+    blanks: 14
+    files: 9
+total:
+  code: 237146
+  comments: 11407
+  blanks: 35491
+  files: 2363
+---
+
+---
