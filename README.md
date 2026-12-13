@@ -38,22 +38,22 @@ Total: **233,911** lines of code across **2191** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 32,126 · **Forks**: 5,841 · **Open issues**: 8,235 · **Contributors**: 138
+- **Stars**: 32,130 · **Forks**: 5,842 · **Open issues**: 8,235 · **Contributors**: 138
 
 ## Totals (cumulative)
 
-- **Releases**: 278 · **Merged PRs**: 8832 · **Open PRs**: 12 · **Closed issues**: 8204 · **Open issues**: 31 · **Commits**: 14353
+- **Releases**: 278 · **Merged PRs**: 8832 · **Open PRs**: 14 · **Closed issues**: 8205 · **Open issues**: 30 · **Commits**: 14353
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 4 | 194 | 10 | 102 | 25 | 283 |
-| last60d | 2026-10-13 | 8 | 397 | 12 | 187 | 28 | 567 |
-| 90d | 2026-09-13 | 9 | 563 | 12 | 271 | 28 | 838 |
-| last180d | 2026-06-15 | 14 | 877 | 12 | 448 | 29 | 1346 |
-| 360d | 2025-12-17 | 17 | 1021 | 12 | 669 | 30 | 1812 |
-| last720d | 2024-12-22 | 42 | 1923 | 12 | 1362 | 31 | 2440 |
+| 30d | 2026-11-13 | 4 | 191 | 12 | 98 | 23 | 228 |
+| last60d | 2026-10-14 | 8 | 389 | 14 | 186 | 27 | 497 |
+| 90d | 2026-09-14 | 9 | 558 | 14 | 270 | 27 | 745 |
+| last180d | 2026-06-16 | 14 | 877 | 14 | 449 | 28 | 1327 |
+| 360d | 2025-12-18 | 17 | 1019 | 14 | 669 | 29 | 1807 |
+| last720d | 2024-12-23 | 42 | 1921 | 14 | 1361 | 30 | 2440 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for jumpserver lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T14:52:53Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:13:39Z._
