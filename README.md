@@ -14,12 +14,12 @@ x install jumpserver
 
 ## Code insight
 
-Total: **237,124** lines of code across **2221** files in the top 5 languages.
+Total: **240,060** lines of code across **2235** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 183,977 | 4,063 | 28,842 | 1942 |
-| JavaScript | 21,757 | 2,353 | 2,092 | 53 |
+| Python | 186,753 | 4,115 | 29,252 | 1955 |
+| JavaScript | 21,916 | 2,353 | 2,103 | 54 |
 | Css | 14,902 | 472 | 2,707 | 22 |
 | Yaml | 8,633 | 585 | 628 | 165 |
 | Svg | 3,598 | 17 | 18 | 39 |
@@ -42,37 +42,37 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v4.10.22` (2026-11-26)
-- **Last commit**: 2026-12-17
+- **Latest**: `v5.3.0` (2026-12-17)
+- **Last commit**: 2026-12-18
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 32,148 · **Forks**: 5,844 · **Open issues**: 8,246 · **Contributors**: 139
+- **Stars**: 32,157 · **Forks**: 5,845 · **Open issues**: 8,250 · **Contributors**: 139
 
 ## Totals (cumulative)
 
-- **Releases**: 278 · **Merged PRs**: 8885 · **Open PRs**: 11 · **Closed issues**: 8220 · **Open issues**: 26 · **Commits**: 14406
+- **Releases**: 279 · **Merged PRs**: 8899 · **Open PRs**: 10 · **Closed issues**: 8220 · **Open issues**: 30 · **Commits**: 14429
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 4 | 221 | 10 | 96 | 19 | 299 |
-| last60d | 2026-10-18 | 7 | 416 | 11 | 193 | 22 | 568 |
-| 90d | 2026-09-18 | 8 | 565 | 11 | 262 | 23 | 816 |
-| last180d | 2026-06-20 | 14 | 928 | 11 | 460 | 24 | 1398 |
-| 360d | 2025-12-22 | 16 | 1069 | 11 | 672 | 25 | 1878 |
-| last720d | 2024-12-27 | 41 | 1965 | 11 | 1370 | 26 | 2492 |
+| 30d | 2026-11-18 | 4 | 230 | 9 | 92 | 21 | 324 |
+| last60d | 2026-10-19 | 8 | 412 | 10 | 192 | 26 | 594 |
+| 90d | 2026-09-19 | 9 | 579 | 10 | 262 | 27 | 842 |
+| last180d | 2026-06-21 | 15 | 942 | 10 | 460 | 28 | 1424 |
+| 360d | 2025-12-23 | 17 | 1079 | 10 | 668 | 29 | 1904 |
+| last720d | 2024-12-28 | 42 | 1979 | 10 | 1368 | 30 | 2515 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [cn-quick_start.sh](https://github.com/jumpserver/jumpserver/releases/download/v5.2.1/cn-quick_start.sh) | 2.5 KiB | `other` |
-| [jumpserver-v5.2.1.tar.gz](https://github.com/jumpserver/jumpserver/releases/download/v5.2.1/jumpserver-v5.2.1.tar.gz) | 20.9 MiB | `native/unknown` |
-| [jumpserver-v5.2.1.tar.gz.md5](https://github.com/jumpserver/jumpserver/releases/download/v5.2.1/jumpserver-v5.2.1.tar.gz.md5) | 32 B | `other` |
-| [quick_start.sh](https://github.com/jumpserver/jumpserver/releases/download/v5.2.1/quick_start.sh) | 2.4 KiB | `other` |
+| [cn-quick_start.sh](https://github.com/jumpserver/jumpserver/releases/download/v5.3.0/cn-quick_start.sh) | 2.6 KiB | `other` |
+| [jumpserver-v5.3.0.tar.gz](https://github.com/jumpserver/jumpserver/releases/download/v5.3.0/jumpserver-v5.3.0.tar.gz) | 21.8 MiB | `native/unknown` |
+| [jumpserver-v5.3.0.tar.gz.md5](https://github.com/jumpserver/jumpserver/releases/download/v5.3.0/jumpserver-v5.3.0.tar.gz.md5) | 32 B | `other` |
+| [quick_start.sh](https://github.com/jumpserver/jumpserver/releases/download/v5.3.0/quick_start.sh) | 2.5 KiB | `other` |
 
 ## Improve this data
 
@@ -83,4 +83,4 @@ Install metadata for jumpserver lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T08:08:29Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:26:08Z._

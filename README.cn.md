@@ -14,12 +14,12 @@ x install jumpserver
 
 ## 代码洞察
 
-合计: **237,124** 行代码（覆盖前 5 种语言、共 **2221** 个文件）。
+合计: **240,060** 行代码（覆盖前 5 种语言、共 **2235** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Python | 183,977 | 4,063 | 28,842 | 1942 |
-| JavaScript | 21,757 | 2,353 | 2,092 | 53 |
+| Python | 186,753 | 4,115 | 29,252 | 1955 |
+| JavaScript | 21,916 | 2,353 | 2,103 | 54 |
 | Css | 14,902 | 472 | 2,707 | 22 |
 | Yaml | 8,633 | 585 | 628 | 165 |
 | Svg | 3,598 | 17 | 18 | 39 |
@@ -42,37 +42,37 @@ x install jumpserver
 
 ## 发布
 
-- **最新版本**: `v4.10.22` (2026-11-26)
-- **最近提交**: 2026-12-17
+- **最新版本**: `v5.3.0` (2026-12-17)
+- **最近提交**: 2026-12-18
 - **Release 含资产**: 4 个
 
 ## 流行度
 
-- **Star**: 32,148 · **Fork**: 5,844 · **开放 issue**: 8,246 · **贡献者**: 139
+- **Star**: 32,157 · **Fork**: 5,845 · **开放 issue**: 8,250 · **贡献者**: 139
 
 ## 累计统计
 
-- **发布数**: 278 · **已合并 PR**: 8885 · **开放 PR**: 11 · **已关闭 issue**: 8220 · **开放 issue**: 26 · **提交数**: 14406
+- **发布数**: 279 · **已合并 PR**: 8899 · **开放 PR**: 10 · **已关闭 issue**: 8220 · **开放 issue**: 30 · **提交数**: 14429
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 4 | 221 | 10 | 96 | 19 | 299 |
-| last60d | 2026-10-18 | 7 | 416 | 11 | 193 | 22 | 568 |
-| 90d | 2026-09-18 | 8 | 565 | 11 | 262 | 23 | 816 |
-| last180d | 2026-06-20 | 14 | 928 | 11 | 460 | 24 | 1398 |
-| 360d | 2025-12-22 | 16 | 1069 | 11 | 672 | 25 | 1878 |
-| last720d | 2024-12-27 | 41 | 1965 | 11 | 1370 | 26 | 2492 |
+| 30d | 2026-11-18 | 4 | 230 | 9 | 92 | 21 | 324 |
+| last60d | 2026-10-19 | 8 | 412 | 10 | 192 | 26 | 594 |
+| 90d | 2026-09-19 | 9 | 579 | 10 | 262 | 27 | 842 |
+| last180d | 2026-06-21 | 15 | 942 | 10 | 460 | 28 | 1424 |
+| 360d | 2025-12-23 | 17 | 1079 | 10 | 668 | 29 | 1904 |
+| last720d | 2024-12-28 | 42 | 1979 | 10 | 1368 | 30 | 2515 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [cn-quick_start.sh](https://github.com/jumpserver/jumpserver/releases/download/v5.2.1/cn-quick_start.sh) | 2.5 KiB | `other` |
-| [jumpserver-v5.2.1.tar.gz](https://github.com/jumpserver/jumpserver/releases/download/v5.2.1/jumpserver-v5.2.1.tar.gz) | 20.9 MiB | `native/unknown` |
-| [jumpserver-v5.2.1.tar.gz.md5](https://github.com/jumpserver/jumpserver/releases/download/v5.2.1/jumpserver-v5.2.1.tar.gz.md5) | 32 B | `other` |
-| [quick_start.sh](https://github.com/jumpserver/jumpserver/releases/download/v5.2.1/quick_start.sh) | 2.4 KiB | `other` |
+| [cn-quick_start.sh](https://github.com/jumpserver/jumpserver/releases/download/v5.3.0/cn-quick_start.sh) | 2.6 KiB | `other` |
+| [jumpserver-v5.3.0.tar.gz](https://github.com/jumpserver/jumpserver/releases/download/v5.3.0/jumpserver-v5.3.0.tar.gz) | 21.8 MiB | `native/unknown` |
+| [jumpserver-v5.3.0.tar.gz.md5](https://github.com/jumpserver/jumpserver/releases/download/v5.3.0/jumpserver-v5.3.0.tar.gz.md5) | 32 B | `other` |
+| [quick_start.sh](https://github.com/jumpserver/jumpserver/releases/download/v5.3.0/quick_start.sh) | 2.5 KiB | `other` |
 
 ## 改进这些数据
 
@@ -83,4 +83,4 @@ jumpserver 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/instal
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261217.yml` · 2026-12-17T08:08:30Z._
+_数据快照: `data/card/261218.yml` · 2026-12-18T05:26:10Z._
