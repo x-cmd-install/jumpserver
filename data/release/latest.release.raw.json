@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 2640,
       "digest": "sha256:1615fe1d6627e8b8a99ec0282e5de737a067251c401a84d22309d05817c8b1fa",
-      "download_count": 76,
+      "download_count": 96,
       "created_at": "2026-12-17T08:57:43Z",
       "updated_at": "2026-12-17T08:57:43Z",
       "browser_download_url": "https://github.com/jumpserver/jumpserver/releases/download/v5.3.0/cn-quick_start.sh"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 22898386,
       "digest": "sha256:c33a9ccd2831375e090db36168ade53968eb6b6003b5c60ca60a8e15d977e8ea",
-      "download_count": 135,
+      "download_count": 160,
       "created_at": "2026-12-17T08:53:18Z",
       "updated_at": "2026-12-17T08:53:19Z",
       "browser_download_url": "https://github.com/jumpserver/jumpserver/releases/download/v5.3.0/jumpserver-v5.3.0.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 32,
       "digest": "sha256:09f30bf5055271cec7fe0208c2ef5ebe2341f8e60aa78a5481b12bca0c6a9afd",
-      "download_count": 26,
+      "download_count": 28,
       "created_at": "2026-12-17T08:53:20Z",
       "updated_at": "2026-12-17T08:53:20Z",
       "browser_download_url": "https://github.com/jumpserver/jumpserver/releases/download/v5.3.0/jumpserver-v5.3.0.tar.gz.md5"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 2511,
       "digest": "sha256:3eaad1b004489b874ba0083ab372251b0e96f66af5d4a2fa1051af5e2b0f20d1",
-      "download_count": 508,
+      "download_count": 609,
       "created_at": "2026-12-17T08:57:41Z",
       "updated_at": "2026-12-17T08:57:41Z",
       "browser_download_url": "https://github.com/jumpserver/jumpserver/releases/download/v5.3.0/quick_start.sh"
