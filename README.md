@@ -14,11 +14,11 @@ x install jumpserver
 
 ## Code insight
 
-Total: **259,737** lines of code across **2366** files in the top 5 languages.
+Total: **261,346** lines of code across **2375** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 205,889 | 4,822 | 31,934 | 2086 |
+| Python | 207,498 | 4,864 | 32,127 | 2095 |
 | JavaScript | 21,916 | 2,353 | 2,103 | 54 |
 | Css | 14,982 | 472 | 2,707 | 23 |
 | Yaml | 9,030 | 606 | 625 | 165 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v5.3.0` (2026-12-17)
-- **Last commit**: 2026-12-28
+- **Last commit**: 2026-12-29
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 32,199 · **Forks**: 5,852 · **Open issues**: 8,301 · **Contributors**: 141
+- **Stars**: 32,203 · **Forks**: 5,851 · **Open issues**: 8,307 · **Contributors**: 141
 
 ## Totals (cumulative)
 
-- **Releases**: 279 · **Merged PRs**: 8985 · **Open PRs**: 16 · **Closed issues**: 8267 · **Open issues**: 34 · **Commits**: 14551
+- **Releases**: 279 · **Merged PRs**: 8999 · **Open PRs**: 15 · **Closed issues**: 8274 · **Open issues**: 33 · **Commits**: 14569
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 1 | 266 | 15 | 89 | 25 | 327 |
-| last60d | 2026-10-29 | 5 | 447 | 15 | 199 | 30 | 664 |
-| 90d | 2026-09-29 | 9 | 611 | 16 | 277 | 31 | 900 |
-| last180d | 2026-07-01 | 15 | 1016 | 16 | 487 | 31 | 1508 |
-| 360d | 2026-01-02 | 17 | 1161 | 16 | 702 | 33 | 2037 |
-| last720d | 2025-01-07 | 41 | 2045 | 16 | 1394 | 34 | 2633 |
+| 30d | 2026-11-29 | 1 | 280 | 14 | 95 | 24 | 350 |
+| last60d | 2026-10-30 | 5 | 456 | 14 | 203 | 29 | 687 |
+| 90d | 2026-09-30 | 9 | 623 | 15 | 283 | 30 | 923 |
+| last180d | 2026-07-02 | 15 | 1029 | 15 | 494 | 30 | 1531 |
+| 360d | 2026-01-03 | 17 | 1175 | 15 | 709 | 32 | 2060 |
+| last720d | 2025-01-08 | 41 | 2051 | 15 | 1400 | 33 | 2650 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for jumpserver lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T06:39:47Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:11:08Z._
